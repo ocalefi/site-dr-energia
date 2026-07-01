@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/png" href="../brand assets/Logo/PNG/ICONE VERDE FUNDO TRANSPARENTE.png" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr. Energia BR — Para Residências</title>
+  <link rel="stylesheet" href="../styles.css" />
+  <link rel="stylesheet" href="../residencial.css" />
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" />
+</head>
+<body>
+
+  <!-- ── NAV (idêntica à home) ── -->
+  <header class="site-header">
+    <nav class="nav container">
+      <a href="../index.html" class="nav-logo">
+        <img src="../brand assets/Logo/PNG/FUNDO TRANSPARENTE LETRA BRANCA ICONE AMARELO.webp" alt="Dr. Energia BR" />
+      </a>
+      <ul class="nav-links">
+        <li class="has-dropdown">
+          <a href="#servicos">Serviços <span class="chevron">▾</span></a>
+          <ul class="dropdown">
+            <li><a href="residencial.html" class="active">Residencial</a></li>
+            <li><a href="comercio-industria-agro.html">Comércio, Indústria e Agro</a></li>
+            <li><a href="investimentos.html">Investimentos</a></li>
+          </ul>
+        </li>
+        <li><a href="../quem-somos.html">Quem somos</a></li>
+        <li><a href="../contato.html">Contato</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ── HERO ── -->
+  <section class="hero res-hero">
+    <img class="hero-bg-img" src="../brand assets/images/703fa470-3d1b-4018-aa7e-928c7102a5ce.jpg" alt="" aria-hidden="true" />
+    <div class="hero-overlay"></div>
+
+    <div class="container hero-content">
+      <p class="res-hero-tag">PARA SUA CASA</p>
+      <h1 class="hero-headline">
+        Aproveite os confortos e utilidades<br />do lar com mais economia e controle
+      </h1>
+      <p class="hero-sub">
+        Descubra como reduzir em até 20% a conta de luz da sua casa ou apartamento<br />através da energia por assinatura. Economia equivalente a duas faturas por ano!
+      </p>
+
+      <!-- selos em linha, dentro do fluxo do hero -->
+      <div class="res-badges-row">
+        <span>
+          <span class="badge-icon"><img src="../brand assets/icons/icon-semcusto.webp" alt="" /></span>
+          Sem custo com placas próprias
+        </span>
+        <span>
+          <span class="badge-icon"><img src="../brand assets/icons/icon-semreformas.webp" alt="" /></span>
+          Sem reformas ou instalações
+        </span>
+        <span>
+          <span class="badge-icon"><img src="../brand assets/icons/icon-sempapelada.webp" alt="" /></span>
+          Sem papelada e burocracia
+        </span>
+      </div>
+
+      <a href="#calculadora" class="btn btn-blue hero-btn">
+        Simule a economia da sua casa <span class="btn-arrow">→</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ── POR QUE TANTAS FAMÍLIAS... ── -->
+  <section class="res-why" id="beneficios">
+    <div class="container">
+      <h2 class="section-title light">
+        Por que tantas famílias maranhenses estão<br />migrando para a energia por assinatura?
+      </h2>
+
+      <div class="res-why-grid">
+
+        <div class="res-card">
+          <div class="res-card-icon icon-down">
+            <img src="../brand assets/images/1bde6711-ba34-42e0-8f17-fc42c2f1c9b6.webp" alt="" />
+          </div>
+          <p>Redução de até 20% na fatura de luz, mês após mês, sem investir um centavo.</p>
+        </div>
+
+        <div class="res-card">
+          <div class="res-card-icon">
+            <img src="../brand assets/images/0a238deb-9243-41b6-947e-30b43c873b34.webp" alt="" />
+          </div>
+          <p>Proteção total contra os aumentos punitivos das bandeiras amarela e vermelha.</p>
+        </div>
+
+        <div class="res-card">
+          <div class="res-card-icon">
+            <img src="../brand assets/images/eb34f548-a34b-4f25-ba16-49a23ace105e.webp" alt="" />
+          </div>
+          <p>Zero dor de cabeça: sem quebrar paredes, sem furar o telhado e livre de manutenção.</p>
+        </div>
+
+        <div class="res-card">
+          <div class="res-card-icon">
+            <img src="../brand assets/images/c236dec9-4132-46e1-b688-d876a3df1dc4.webp" alt="" />
+          </div>
+          <p>Energia 100% limpa e renovável, reduzindo o impacto ambiental da sua casa.</p>
+        </div>
+
+        <div class="res-card">
+          <div class="res-card-icon">
+            <img src="../brand assets/images/6babd351-afb3-4459-95df-e427648fde32.webp" alt="" />
+          </div>
+          <p>Controle na palma da mão com nosso aplicativo exclusivo e transparente.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── TABELA COMPARATIVA ── -->
+  <section class="res-compare">
+    <div class="container">
+      <h2 class="section-title dark">
+        Descubra por que a Dr. Energia BR é a escolha inteligente para quem quer economia de verdade no Maranhão
+      </h2>
+
+      <div class="res-table-wrap">
+        <table class="res-table">
+          <thead>
+            <tr>
+              <th class="col-feature">Benefícios e Entregas</th>
+              <th class="col-dr">
+                Dr Energia BR<br /><span class="col-sub">(Assinatura)</span>
+              </th>
+              <th class="col-placa">
+                Placa Solar<br /><span class="col-sub">(Instalação no telhado)</span>
+              </th>
+              <th class="col-trad">
+                Tradicional<br /><span class="col-sub">(Apenas Equatorial)</span>
+              </th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Economia na fatura ou Renda Passiva</td>
+              <td class="check"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="var(--green-lime)"/><path d="M7 12l4 4 6-7" stroke="#0d1b28" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></td>
+              <td class="check"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="none" stroke="#171716" stroke-width="1.5"/><path d="M7 12l4 4 6-7" stroke="#171716" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></td>
+              <td class="cross">—</td>
+            </tr>
+            <tr>
+              <td>Energia 100% Limpa</td>
+              <td class="check"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="var(--green-lime)"/><path d="M7 12l4 4 6-7" stroke="#0d1b28" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></td>
+              <td class="check"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="none" stroke="#171716" stroke-width="1.5"/><path d="M7 12l4 4 6-7" stroke="#171716" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></td>
+              <td class="cross">—</td>
+            </tr>
+            <tr>
+              <td>Sem investimento financeiro prévio</td>
+              <td class="check"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="var(--green-lime)"/><path d="M7 12l4 4 6-7" stroke="#0d1b28" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></td>
+              <td class="cross">—</td>
+              <td class="check"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="none" stroke="#171716" stroke-width="1.5"/><path d="M7 12l4 4 6-7" stroke="#171716" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></td>
+            </tr>
+            <tr>
+              <td>Sem obras ou placas no seu imóvel</td>
+              <td class="check"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="var(--green-lime)"/><path d="M7 12l4 4 6-7" stroke="#0d1b28" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></td>
+              <td class="cross">—</td>
+              <td class="check"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="none" stroke="#171716" stroke-width="1.5"/><path d="M7 12l4 4 6-7" stroke="#171716" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></td>
+            </tr>
+            <tr>
+              <td>Livre de custos com manutenção</td>
+              <td class="check"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="var(--green-lime)"/><path d="M7 12l4 4 6-7" stroke="#0d1b28" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></td>
+              <td class="cross">—</td>
+              <td class="check"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="none" stroke="#171716" stroke-width="1.5"/><path d="M7 12l4 4 6-7" stroke="#171716" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></td>
+            </tr>
+            <tr>
+              <td>Blindagem contra Bandeiras (Amarela/Vermelha)</td>
+              <td class="check"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="var(--green-lime)"/><path d="M7 12l4 4 6-7" stroke="#0d1b28" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></td>
+              <td class="check"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="none" stroke="#171716" stroke-width="1.5"/><path d="M7 12l4 4 6-7" stroke="#171716" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></td>
+              <td class="cross">—</td>
+            </tr>
+            <tr>
+              <td>Gestão completa de burocracia</td>
+              <td class="check"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="var(--green-lime)"/><path d="M7 12l4 4 6-7" stroke="#0d1b28" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></td>
+              <td class="cross">—</td>
+              <td class="cross">—</td>
+            </tr>
+            <tr>
+              <td>Aplicativo com alertas de consumo</td>
+              <td class="check"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="var(--green-lime)"/><path d="M7 12l4 4 6-7" stroke="#0d1b28" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></td>
+              <td class="cross">—</td>
+              <td class="cross">—</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CALCULADORA (reutilizada) ── -->
+  <section class="calculator-section" id="calculadora">
+    <div class="container">
+      <h2 class="section-title dark">Projeção de valor economizado com faturas de luz</h2>
+      <div class="dr-calculator-container">
+        <div class="dr-calc-header">
+          <label for="billSlider">Sua fatura média mensal</label>
+          <span id="billDisplay">R$ 5.000,00</span>
+        </div>
+        <input type="range" id="billSlider" min="1000" max="20000" step="500" value="5000" />
+        <div class="dr-years-section">
+          <label>Tempo de assinatura com a Dr. Energia BR</label>
+          <div class="dr-years-buttons">
+            <button class="dr-year-btn active" data-years="1">1 ano</button>
+            <button class="dr-year-btn" data-years="5">5 anos</button>
+            <button class="dr-year-btn" data-years="10">10 anos</button>
+          </div>
+        </div>
+        <div class="dr-result-section">
+          <span>Economia total estimada:</span>
+          <strong id="savingsDisplay">Até R$ 12.000,00</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── APP SECTION (mesmos cards, fundo escuro) ── -->
+  <section class="app-section res-app-dark" id="app">
+    <div class="container">
+      <h2 class="section-title light">
+        Aproveite ainda mais economia<br />e controle com nosso aplicativo
+      </h2>
+      <p class="section-sub light">
+        Acompanhe seus créditos e fique atento aos melhores momentos para usar energia com mais desconto.
+      </p>
+
+      <div class="app-cards">
+        <div class="app-card">
+          <div class="app-card-img">
+            <img src="../brand assets/images/203db26a-f5db-4c4d-aeb4-f25b4d817cdd.webp" alt="Alertas inteligentes" />
+            <div class="app-card-overlay"><h3>Alertas inteligentes</h3></div>
+          </div>
+          <div class="app-card-desc">
+            <p>Aproveite períodos de alta geração para consumo intenso pagando menos, ideal para chuveiro, máquinas e veículos elétricos.</p>
+          </div>
+        </div>
+        <div class="app-card">
+          <div class="app-card-img">
+            <img src="../brand assets/images/049f02b4-876d-42ad-97bd-ffb1301e329c.webp" alt="Transparência total" />
+            <div class="app-card-overlay"><h3>Transparência total</h3></div>
+          </div>
+          <div class="app-card-desc">
+            <p>Acompanhe a geração da sua cota da usina, créditos aplicados e histórico mês a mês de forma clara, rastreável e fácil de conferir.</p>
+          </div>
+        </div>
+        <div class="app-card">
+          <div class="app-card-img">
+            <img src="../brand assets/images/3a123ad2-3a69-47d3-ad8e-8fed954059e2.jpg" alt="Atendimento e suporte" />
+            <div class="app-card-overlay"><h3>Atendimento e suporte</h3></div>
+          </div>
+          <div class="app-card-desc">
+            <p>Tire dúvidas, acompanhe sua ativação e resolva solicitações com praticidade e resposta mais rápida.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── LIBERDADE E ECONOMIA (imagem grande) ── -->
+  <section class="res-lifestyle">
+    <div class="res-lifestyle-img">
+      <img src="../brand assets/images/c8025b1b-ee71-4754-b349-79ce8e7f3f57.webp" alt="Família aproveitando energia solar" />
+      <div class="res-lifestyle-overlay">
+        <div class="res-lifestyle-glass">
+          <h2>Liberdade e economia para aproveitar o melhor do seu lar</h2>
+          <p>A economia mensal gerada pela assinatura solar e a inteligência do nosso aplicativo permitem que você alivie o orçamento doméstico e use a energia a seu favor:</p>
+          <ul>
+            <li><strong>Ligue o ar-condicionado sem culpa:</strong> Desfrute do conforto térmico sem o medo das taxas extras da Equatorial no fim do mês.</li>
+            <li><strong>Smart Alerts (Alertas Inteligentes):</strong> Seja avisado pelo app sobre os períodos de alta geração solar para usar chuveiros, lavadoras e secadoras pagando menos.</li>
+            <li><strong>Invista no futuro:</strong> Use a economia para comprar eletrodomésticos mais modernos ou carregar seu veículo elétrico de forma sustentável.</li>
+          </ul>
+          <p>Tudo isso com a consciência tranquila de quem consome energia limpa e tem o controle da própria fatura.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── DEPOIMENTOS ── -->
+  <section class="res-testimonials">
+    <div class="container">
+      <h2 class="section-title light">Clientes que economizam<br />com a Dr. Energia BR</h2>
+
+      <div class="testimonials-grid">
+
+        <div class="testimonial-card">
+          <span class="testimonial-quote">"</span>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud.</p>
+          <div class="testimonial-stars">
+            <img src="../brand assets/images/f4da0955-d810-452a-9669-5454937f06d1.svg" alt="★★★★★" />
+          </div>
+          <p class="testimonial-name">Nome do cliente</p>
+        </div>
+
+        <div class="testimonial-card">
+          <span class="testimonial-quote">"</span>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud.</p>
+          <div class="testimonial-stars">
+            <img src="../brand assets/images/f4da0955-d810-452a-9669-5454937f06d1.svg" alt="★★★★★" />
+          </div>
+          <p class="testimonial-name">Nome do cliente</p>
+        </div>
+
+        <div class="testimonial-card">
+          <span class="testimonial-quote">"</span>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud.</p>
+          <div class="testimonial-stars">
+            <img src="../brand assets/images/2ca73ffc-6815-495e-9ec1-0b6279a92884.svg" alt="★★★★★" />
+          </div>
+          <p class="testimonial-name">Nome do cliente</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── NUMBERS / STATS ── -->
+  <section class="res-stats">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <span class="stat-num">90%</span>
+          <div class="stat-divider"></div>
+          <p>de economia gerada para nossos clientes</p>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">55</span>
+          <div class="stat-divider"></div>
+          <p>contas atendidas no MA</p>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">72</span>
+          <div class="stat-divider"></div>
+          <p>MWh gerados e compensados</p>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">82</span>
+          <div class="stat-divider"></div>
+          <p>parceiros cooperados na operação</p>
+        </div>
+      </div>
+
+      <div class="stats-cta">
+        <a href="https://wa.me/559888049776?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20economizar%20na%20minha%20conta%20de%20luz%20com%20energia%20solar.%20Pode%20me%20ajudar%3F" class="btn btn-blue">
+          Quero economia na minha conta <span class="btn-arrow">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FINAL CTA (com imagem de fundo) ── -->
+  <section class="res-final-cta">
+    <img class="res-final-cta-bg" src="../brand assets/images/7556e3da-365d-4c5d-871c-2bb361f5eb89.jpg" alt="" aria-hidden="true" />
+    <div class="res-final-cta-overlay"></div>
+    <div class="container res-final-cta-content">
+      <h2>Dê o primeiro passo para encontrar<br />seu lugar ao sol com a Dr. Energia BR</h2>
+      <div class="final-cta-buttons">
+        <a href="https://wa.me/559888049776?text=Ol%C3%A1%21%20Gostaria%20de%20simular%20quanto%20posso%20economizar%20na%20minha%20conta%20de%20luz%20com%20a%20Dr.%20Energia%20BR." class="btn btn-green">Iniciar simulação <span class="btn-arrow">→</span></a>
+        <a href="https://wa.me/559888049776?text=Ol%C3%A1%21%20Quero%20saber%20mais%20sobre%20a%20assinatura%20de%20energia%20solar%20para%20resid%C3%AAncias." class="btn btn-yellow">Pedir mais informações <span class="btn-arrow">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER (idêntico à home) ── -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+
+      <div class="footer-logo">
+        <img src="../brand assets/Logo/PNG/ESCURO FUNDO TRANSPARENTE.webp" alt="Dr. Energia BR" />
+      </div>
+
+      <div class="footer-contact">
+        <h4>Entre em contato conosco!</h4>
+        <div class="footer-contact-item">
+          <img class="footer-contact-icon" src="../brand assets/icons/whatsapp-icon.webp" alt="WhatsApp" />
+          <a href="https://wa.me/559888049776" class="footer-phone">98 98804-9776</a>
+        </div>
+        <div class="footer-contact-item">
+          <svg class="footer-contact-icon" viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="22" cy="22" r="22" fill="#1a2b3c"/>
+            <path fill="white" d="M22 11c-4.42 0-8 3.58-8 8 0 5.6 7.33 13.6 7.64 13.94a.5.5 0 00.72 0C22.67 32.6 30 24.6 30 19c0-4.42-3.58-8-8-8zm0 11a3 3 0 110-6 3 3 0 010 6z"/>
+          </svg>
+          <address>R. Garoupas, 43 · Calhau, São Luís - MA</address>
+        </div>
+      </div>
+
+      <div class="footer-social">
+        <h4>Nos siga:</h4>
+        <div class="social-icons">
+          <a href="#" aria-label="Facebook">
+            <img src="../brand assets/icons/facebook-icon.webp" alt="Facebook" />
+          </a>
+          <a href="#" aria-label="Instagram">
+            <img src="../brand assets/icons/instagram-icon.webp" alt="Instagram" />
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="../main.js"></script>
+
+    <a class="wa-float" href="https://wa.me/559888049776?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20sobre%20a%20Dr.%20Energia%20BR%20e%20suas%20solu%C3%A7%C3%B5es%20de%20energia%20solar." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+    <i class="fa fa-whatsapp"></i>
+  </a>
+</body>
+</html>

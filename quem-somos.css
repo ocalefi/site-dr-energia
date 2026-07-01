@@ -1,0 +1,313 @@
+/* ═══════════════════════════════════════════════════
+   QUEM SOMOS — estilos específicos
+═══════════════════════════════════════════════════ */
+
+/* ── Hero ── */
+.qs-hero .hero-bg-img {
+  top: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+}
+
+.qs-hero .hero-overlay {
+  background:
+    radial-gradient(ellipse at center, rgba(13, 27, 40, 0.3) 0%, rgba(13, 27, 40, 0.82) 100%),
+    linear-gradient(to bottom, rgba(13, 27, 40, 0.65) 0%, rgba(13, 27, 40, 0.2) 35%, rgba(13, 27, 40, 0.2) 65%, rgba(13, 27, 40, 0.65) 100%);
+}
+
+.qs-hero .hero-content {
+  max-width: 1400px;
+  align-items: center;
+  text-align: center;
+}
+
+.qs-hero-tag {
+  font-size: clamp(16px, 1.67vw, 32px);
+  font-weight: 400;
+  color: var(--yellow);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.qs-hero .hero-headline {
+  font-size: clamp(28px, 3.13vw, 60px);
+  line-height: 1.08;
+  max-width: 1000px;
+  margin-inline: auto;
+}
+
+.qs-hero .hero-sub {
+  font-size: clamp(16px, 1.88vw, 36px);
+  max-width: 940px;
+  margin-inline: auto;
+  white-space: normal;
+}
+
+/* ── Hero badges ── */
+.qs-hero-badges {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(16px, 2.5vw, 40px);
+  margin-bottom: clamp(24px, 3vw, 40px);
+  flex-wrap: wrap;
+}
+
+.qs-hero-badges span {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: clamp(13px, 1.15vw, 22px);
+  font-weight: 400;
+  color: var(--white);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  white-space: nowrap;
+}
+
+.qs-hero-badges span img {
+  width: clamp(20px, 1.8vw, 34px);
+  height: clamp(20px, 1.8vw, 34px);
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.qs-badge-sep {
+  width: 1px;
+  height: clamp(18px, 1.8vw, 28px);
+  background: rgba(255, 255, 255, 0.4);
+  display: block;
+  flex-shrink: 0;
+}
+
+/* ── Dr. Energia BR + COOPBRAVE ── */
+.qs-about {
+  background: var(--dark-navy);
+  padding-block: clamp(60px, 8vw, 120px);
+}
+
+.qs-about-grid {
+  display: grid;
+  grid-template-columns: 1fr 2px 1fr;
+  gap: clamp(40px, 5vw, 80px);
+  align-items: start;
+}
+
+.qs-about-divider {
+  background: rgba(155, 246, 33, 0.35);
+  align-self: stretch;
+}
+
+.qs-about-col h2 {
+  font-size: clamp(22px, 2.4vw, 46px);
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.15;
+  margin-bottom: clamp(20px, 2.5vw, 36px);
+}
+
+.qs-about-col p {
+  font-size: clamp(14px, 1.2vw, 22px);
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.7;
+  text-align: justify;
+  margin-bottom: 1.2em;
+}
+
+.qs-about-col p:last-child {
+  margin-bottom: 0;
+}
+
+/* ── Nossa Visão (light bg) ── */
+.qs-vision {
+  background: #F7F7EF;
+  padding-block: clamp(60px, 8vw, 120px);
+}
+
+.qs-vision-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.qs-vision-card {
+  background: #F7F7EF;
+  border: 1px solid var(--green-lime);
+  border-radius: 10px;
+  padding: clamp(24px, 2.5vw, 40px) clamp(20px, 2vw, 32px);
+  box-shadow: 0 4px 40px 5px rgba(110, 172, 26, 0.4);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.qs-vision-icon {
+  width: clamp(48px, 4.5vw, 80px);
+  height: clamp(48px, 4.5vw, 80px);
+  object-fit: contain;
+}
+
+.qs-vision-card h3 {
+  font-size: clamp(18px, 1.6vw, 30px);
+  font-weight: 700;
+  color: var(--dark-navy);
+  line-height: 1.2;
+}
+
+.qs-vision-card p {
+  font-size: clamp(13px, 1.1vw, 20px);
+  color: #5c5d5e;
+  line-height: 1.65;
+  text-align: justify;
+}
+
+/* ── Nossos Números ── */
+.qs-numbers {
+  background: var(--dark-navy);
+  padding-block: clamp(60px, 8vw, 120px);
+}
+
+.qs-numbers-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(40px, 5vw, 80px);
+  align-items: center;
+}
+
+.qs-numbers-title {
+  font-size: clamp(28px, 3.4vw, 52px);
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.12;
+  margin-bottom: clamp(24px, 3vw, 40px);
+}
+
+.qs-numbers-text p {
+  font-size: clamp(14px, 1.2vw, 22px);
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.7;
+  text-align: justify;
+  margin-bottom: 1.2em;
+}
+
+.qs-numbers-text p:last-child {
+  margin-bottom: 0;
+}
+
+.qs-stats-box {
+  background: #0c1722;
+  border-radius: 20px;
+  padding: clamp(28px, 3.5vw, 56px) clamp(24px, 3vw, 48px);
+}
+
+.qs-stats-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(32px, 4vw, 56px) clamp(24px, 3vw, 48px);
+}
+
+.qs-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.qs-stat-num {
+  display: block;
+  font-size: clamp(40px, 5vw, 80px);
+  font-weight: 700;
+  color: var(--green-lime);
+  line-height: 1;
+}
+
+.qs-stat-divider {
+  height: 8px;
+  width: clamp(100px, 12vw, 200px);
+  background: linear-gradient(to right, #0183FF, transparent);
+}
+
+.qs-stat p {
+  font-size: clamp(13px, 1.1vw, 20px);
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* ── Visão Empreendedora ── */
+.qs-founder {
+  background: #F7F7EF;
+  padding-block: clamp(60px, 8vw, 120px);
+}
+
+.qs-founder-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(40px, 5vw, 80px);
+  align-items: start;
+}
+
+.qs-founder-col p {
+  font-size: clamp(14px, 1.2vw, 22px);
+  color: #5c5d5e;
+  line-height: 1.7;
+  text-align: justify;
+  margin-bottom: clamp(24px, 3vw, 40px);
+}
+
+.qs-founder-img {
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.qs-founder-img img {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+/* ── Responsive ── */
+@media (max-width: 1024px) {
+  .qs-about-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .qs-about-divider {
+    height: 2px;
+    width: 100%;
+  }
+
+  .qs-numbers-grid,
+  .qs-founder-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .qs-vision-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .qs-stats-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .qs-hero-badges {
+    gap: 12px;
+  }
+
+  .qs-badge-sep {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .qs-stats-grid {
+    grid-template-columns: 1fr;
+  }
+}

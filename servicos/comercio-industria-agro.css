@@ -1,0 +1,503 @@
+/* ═══════════════════════════════════════════════════
+   COMÉRCIO, INDÚSTRIA E AGRO — estilos específicos
+═══════════════════════════════════════════════════ */
+
+/* ── Hero ── */
+.cia-hero .hero-bg-img {
+  top: 0;
+  width: 100%;
+  height: 100%;
+  transform: scale(1);
+  object-fit: cover;
+  object-position: center center;
+}
+
+.cia-hero .hero-content {
+  max-width: 1500px;
+}
+
+.cia-hero-tag {
+  font-size: clamp(16px, 1.67vw, 32px);
+  font-weight: 400;
+  color: var(--yellow);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.cia-hero .hero-headline {
+  font-size: clamp(28px, 3.13vw, 60px);
+  line-height: 1.08;
+  max-width: 1000px;
+}
+
+.cia-hero .hero-sub {
+  font-size: clamp(16px, 1.88vw, 36px);
+  max-width: 880px;
+}
+
+/* ── Problema / Split ── */
+.cia-problem {
+  background: var(--dark-navy);
+  padding-block: clamp(60px, 8vw, 120px);
+}
+
+.cia-problem-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(32px, 4vw, 80px);
+  align-items: center;
+}
+
+.cia-problem-img {
+  border-radius: 20px;
+  overflow: hidden;
+  aspect-ratio: 3 / 4;
+}
+
+.cia-problem-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+}
+
+.cia-problem-text h2 {
+  font-size: clamp(22px, 2.7vw, 52px);
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.15;
+  margin-bottom: clamp(20px, 2.5vw, 40px);
+}
+
+.cia-problem-text p {
+  font-size: clamp(15px, 1.3vw, 26px);
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.65;
+  text-align: justify;
+  margin-bottom: 1.2em;
+}
+
+.cia-problem-text p:last-child {
+  margin-bottom: 0;
+}
+
+.cia-problem-text strong {
+  color: #fff;
+  font-weight: 700;
+}
+
+/* ── Quem se beneficia ── */
+.cia-who {
+  background: var(--dark-navy);
+  padding-block: clamp(60px, 8vw, 120px);
+}
+
+/* stage: posição relativa — imagem no centro, colunas sobrepostas */
+.cia-who-stage {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0;
+  margin-top: clamp(40px, 4vw, 64px);
+  min-height: 520px;
+}
+
+.cia-who-img {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 46%;
+  max-width: 680px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.cia-who-img img {
+  width: 100%;
+  display: block;
+}
+
+.cia-who-col {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  width: 42%;
+}
+
+.cia-who-col--right {
+  align-items: flex-end;
+}
+
+.cia-who-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: rgba(13, 27, 40, 0.65);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  border: 1px solid rgba(155, 246, 33, 0.5);
+  border-radius: 16px;
+  padding: clamp(12px, 1.2vw, 18px) clamp(16px, 1.5vw, 24px);
+  width: 100%;
+}
+
+.cia-who-check {
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+}
+
+.cia-who-item span {
+  font-size: clamp(16px, 1.4vw, 26px);
+  font-weight: 700;
+  color: #fff;
+  font-family: 'Syne', sans-serif;
+  line-height: 1.3;
+}
+
+.cia-who-item em {
+  font-style: normal;
+  font-weight: 400;
+  font-size: 0.78em;
+  color: rgba(255, 255, 255, 0.65);
+}
+
+.cia-who-subtitle {
+  font-size: clamp(15px, 1.35vw, 26px);
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.55;
+  text-align: center;
+  max-width: 860px;
+  margin: clamp(32px, 3vw, 56px) auto 0;
+}
+
+.cia-who-subtitle span {
+  color: var(--green-lime);
+  font-weight: 700;
+}
+
+/* ── Inteligência energética (split texto + imagem) ── */
+.cia-intel {
+  background: #F7F7EF;
+  padding-block: clamp(60px, 8vw, 120px);
+}
+
+.cia-intel-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(40px, 5vw, 80px);
+  align-items: center;
+}
+
+.cia-intel-left h2 {
+  font-size: clamp(22px, 2.7vw, 52px);
+  font-weight: 700;
+  color: var(--dark-navy);
+  line-height: 1.15;
+  margin-bottom: clamp(16px, 2vw, 32px);
+}
+
+.cia-intel-left > p {
+  font-size: clamp(14px, 1.2vw, 22px);
+  color: #5c5d5e;
+  line-height: 1.7;
+  text-align: justify;
+  margin-bottom: clamp(20px, 2vw, 32px);
+}
+
+.cia-intel-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 clamp(16px, 2vw, 28px);
+  display: flex;
+  flex-direction: column;
+  gap: clamp(12px, 1.2vw, 20px);
+}
+
+.cia-intel-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.cia-intel-list li svg {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.cia-intel-list li span {
+  font-size: clamp(14px, 1.2vw, 22px);
+  color: var(--dark-navy);
+  line-height: 1.6;
+  text-align: justify;
+}
+
+.cia-intel-list li strong {
+  font-weight: 700;
+  color: var(--dark-navy);
+}
+
+.cia-intel-closing {
+  font-size: clamp(13px, 1.1vw, 20px) !important;
+  color: #5c5d5e !important;
+  line-height: 1.7 !important;
+  text-align: justify !important;
+  margin: 0 !important;
+}
+
+.cia-intel-right img {
+  width: 100%;
+  display: block;
+  border-radius: 20px;
+  object-fit: cover;
+  max-height: 700px;
+}
+
+/* ── Sustentabilidade ── */
+.cia-sustain {
+  background: #F7F7EF;
+  padding-block: clamp(60px, 8vw, 120px);
+}
+
+.cia-sustain-wrap {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.cia-sustain-bg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 520px;
+  object-fit: cover;
+  object-position: center;
+  pointer-events: none;
+}
+
+.cia-sustain-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(7, 17, 25, 0.55);
+}
+
+.cia-sustain-glass {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 72%;
+  z-index: 1;
+  background: rgba(13, 27, 40, 0.5);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 20px;
+  padding: clamp(28px, 3.5vw, 60px) clamp(32px, 4vw, 72px);
+  text-align: center;
+}
+
+.cia-sustain-glass h2 {
+  font-size: clamp(22px, 2.7vw, 52px);
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.2;
+  margin-bottom: clamp(20px, 2.5vw, 40px);
+}
+
+.cia-sustain-glass p {
+  font-size: clamp(14px, 1.2vw, 24px);
+  color: rgba(255, 255, 255, 0.9);
+  line-height: 1.7;
+  text-align: left;
+  margin-bottom: 1em;
+}
+
+.cia-sustain-glass p:last-child {
+  margin-bottom: 0;
+}
+
+/* ── Depoimentos em vídeo ── */
+.cia-testimonials {
+  background: var(--dark-navy);
+  padding-block: clamp(60px, 8vw, 120px);
+}
+
+.cia-video-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-top: clamp(32px, 3vw, 56px);
+}
+
+.cia-video-card {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  aspect-ratio: 3 / 4;
+  cursor: pointer;
+}
+
+.cia-video-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.cia-video-card:hover img {
+  transform: scale(1.04);
+}
+
+.cia-video-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.47);
+}
+
+.cia-video-play {
+  position: absolute;
+  top: clamp(10px, 1.5vw, 20px);
+  left: clamp(10px, 1.5vw, 20px);
+  background: rgba(13, 27, 40, 0.27);
+  border-radius: 10px;
+  width: 56px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cia-video-play svg {
+  width: 28px;
+  height: 28px;
+  fill: #fff;
+}
+
+.cia-video-caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: clamp(12px, 1.5vw, 20px);
+}
+
+.cia-video-caption p {
+  font-size: clamp(16px, 1.2vw, 22px);
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.3;
+  margin-bottom: 12px;
+  font-family: 'Syne', sans-serif;
+}
+
+.cia-video-name {
+  background: rgba(92, 106, 120, 0.3);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 100px;
+  padding: 8px 16px;
+  text-align: center;
+  font-size: clamp(14px, 1vw, 18px);
+  color: #fff;
+  font-family: 'Syne', sans-serif;
+}
+
+/* ── Responsive ── */
+@media (max-width: 1024px) {
+
+  .cia-problem-grid,
+  .cia-intel-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cia-problem-img {
+    aspect-ratio: 16 / 9;
+  }
+
+  /* who: empilha em mobile */
+  .cia-who-stage {
+    flex-direction: column;
+    min-height: unset;
+    gap: 24px;
+  }
+
+  .cia-who-img {
+    position: static;
+    transform: none;
+    width: 80%;
+    max-width: 480px;
+    margin: 0 auto;
+  }
+
+  .cia-who-col {
+    width: 100%;
+  }
+
+  .cia-who-col--right {
+    align-items: flex-start;
+  }
+
+  .cia-video-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .cia-video-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .cia-who-item span {
+    font-size: 16px;
+  }
+
+  /* who: items mais próximos e equidistantes */
+  .cia-who-col {
+    gap: 16px;
+  }
+
+  /* intel: fontes maiores proporcionalmente */
+  .cia-intel-left > p {
+    font-size: clamp(16px, 4vw, 22px);
+  }
+
+  .cia-intel-list li span {
+    font-size: clamp(16px, 4vw, 22px);
+  }
+
+  .cia-intel-closing {
+    font-size: clamp(15px, 3.5vw, 20px) !important;
+  }
+
+  /* sustain: mesmo fix do res-lifestyle — glass mais largo, bg com altura suficiente */
+  .cia-sustain-bg {
+    min-height: 700px;
+  }
+
+  .cia-sustain-glass {
+    width: 92%;
+    padding: clamp(20px, 5vw, 32px) clamp(18px, 4vw, 28px);
+  }
+}
+
+@media (max-width: 480px) {
+  .cia-video-grid {
+    grid-template-columns: 1fr;
+  }
+}
+/* ── Calculadora: fundo claro nesta página ── */
+.calculator-section {
+  background: #F7F7EF;
+}
